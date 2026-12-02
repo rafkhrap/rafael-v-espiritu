@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Rafael V. Espiritu, a fourth-year BS Information Technology student seeking an OJT placement for the second semester starting December 2026.">
+  <meta name="author" content="Rafael V. Espiritu">
+  <meta name="theme-color" content="#080E1B" id="theme-color-meta">
+
+  <title>Rafael V. Espiritu | BS Information Technology Portfolio</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      try {
+        var storedTheme = localStorage.getItem("rve-theme");
+        if (storedTheme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (error) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header__inner">
+      <a class="brand" href="#home" aria-label="Rafael V. Espiritu, back to home">
+        <span class="brand__name">Rafael V. Espiritu</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home" aria-current="location">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#credentials">Credentials</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5Z"/>
+          </svg>
+        </button>
+
+        <a class="header__resume" href="assets/files/Rafael-V-Espiritu-Resume.pdf" target="_blank" rel="noopener noreferrer">
+          Resume
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="shell hero__grid">
+        <div class="hero__content reveal">
+          <p class="hero__kicker">Portfolio <span aria-hidden="true">/</span> 2026</p>
+
+          <h1 class="hero__title">
+            <span>Rafael V.</span>
+            <span class="hero__title-accent">Espiritu</span>
+          </h1>
+
+          <p class="hero__role">BS Information Technology student</p>
+
+          <p class="hero__status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for OJT &middot; Second semester starting December 2026
+          </p>
+
+          <p class="hero__lead">
+            Interested in UI/UX design, software QA testing, system analysis, and technical
+            documentation. I use academic projects to practice careful testing, clear
+            documentation, and thoughtful interface design.
+          </p>
+
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">
+              View projects
+            </a>
+            <a class="button button--ghost" href="assets/files/Rafael-V-Espiritu-Resume.pdf" target="_blank" rel="noopener noreferrer">
+              View resume
+            </a>
+          </div>
+        </div>
+
+        <figure class="portrait reveal">
+          <div class="portrait__orbit portrait__orbit--outer" aria-hidden="true"></div>
+          <div class="portrait__orbit portrait__orbit--inner" aria-hidden="true"></div>
+
+          <div class="portrait__frame">
+            <img
+              src="assets/images/profilepic.jpg"
+              alt="Portrait of Rafael V. Espiritu"
+              width="860"
+              height="878"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </div>
+
+          <figcaption class="portrait__caption">
+            <span>Rafael V. Espiritu</span>
+            <span>San Ildefonso, Bulacan</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="shell hero__foot" aria-hidden="true">
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">01 / About</p>
+          <div class="section-head__body">
+            <h2>The details are where a system becomes understandable.</h2>
+          </div>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__story reveal">
+            <p class="about__lead">
+              I am drawn to the parts of a project that help a team understand what is
+              being built: clear requirements, useful diagrams, careful testing, and
+              documentation people can follow.
+            </p>
+            <p>
+              My academic work has given me experience in manual functional testing,
+              system analysis, technical documentation, and basic Figma prototyping. I
+              enjoy checking how systems behave, spotting inconsistencies, and organizing
+              information so others can work with it.
+            </p>
+          </div>
+
+          <aside class="about__aside reveal" aria-label="Personal details">
+            <dl class="info-list">
+              <div>
+                <dt>Focus</dt>
+                <dd>UI/UX design, software QA, system analysis, and documentation</dd>
+              </div>
+              <div>
+                <dt>Based in</dt>
+                <dd>San Ildefonso, Bulacan</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">02 / Skills</p>
+          <div class="section-head__body">
+            <h2>Tools and methods I have used for my personal and academic projects.</h2>
+          </div>
+        </div>
+
+        <div class="skill-groups">
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">01</span>
+                <h3>Software Testing</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>Manual Functional Testing</li>
+                <li>Navigation Testing</li>
+                <li>UI Review</li>
+                <li>Data Verification</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">02</span>
+                <h3>UI/UX Design</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>Basic Figma Prototyping</li>
+                <li>Page Layout Creation</li>
+                <li>Button Interaction and User Flow Connections</li>
+                <li>Wix</li>
+                <li>WordPress</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">03</span>
+                <h3>System Analysis and Documentation</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>System Documentation</li>
+                <li>Software Requirements Specification (SRS)</li>
+                <li>System Diagrams</li>
+                <li>Visual Workflows</li>
+                <li>Technical Writing</li>
+                <li>Document Formatting</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">04</span>
+                <h3>Modeling and Design Tools</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>Figma</li>
+                <li>draw.io</li>
+                <li>Lucidchart</li>
+                <li>Bricklink Studio (Digital LEGO Modeling)</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">05</span>
+                <h3>Programming and Web Technologies</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>Python</li>
+                <li>C++</li>
+                <li>Java</li>
+                <li>Visual Basic .NET</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">06</span>
+                <h3>Database Management</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>SQL</li>
+                <li>MySQL</li>
+                <li>Basic CRUD Operations</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">07</span>
+                <h3>Development Tools</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Visual Studio Code</li>
+                <li>XAMPP</li>
+                <li>Microsoft Visual Basic 2010 Express</li>
+                <li>Oracle VM VirtualBox</li>
+              </ul>
+            </section>
+
+            <section class="skill-group reveal">
+              <div class="skill-group__heading">
+                <span aria-hidden="true">08</span>
+                <h3>Productivity Tools</h3>
+              </div>
+              <ul class="skill-group__items">
+                <li>Microsoft Office</li>
+                <li>Google Workspace</li>
+                <li>Canva</li>
+                <li>DaVinci Resolve</li>
+                <li>Adobe Photoshop</li>
+              </ul>
+            </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">03 / Projects</p>
+          <div class="section-head__body">
+            <h2>Academic projects, presented through the work I actually did.</h2>
+          </div>
+        </div>
+
+        <div class="projects__list">
+          <article class="project reveal">
+            <figure class="project__media">
+              <div class="preview">
+                <div class="preview__bar" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <p>dialysave / homepage</p>
+                </div>
+                <div class="preview__screen">
+                  <img
+                    class="preview__image"
+                    src="assets/images/DialySave.png"
+                    alt="Homepage of the DialySAVE treatment tracking system for Emmanuel Hospital Dialysis Center"
+                    width="1400"
+                    height="708"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+              </div>
+              <figcaption class="preview__caption">
+                <span>DialySAVE homepage</span>
+                <span>Emmanuel Hospital Dialysis Center</span>
+              </figcaption>
+            </figure>
+
+            <div class="project__content">
+              <div class="project__top">
+                <span class="project__number">01</span>
+                <span class="label">Capstone project</span>
+              </div>
+
+              <h3 class="project__title">
+                <span>DialySAVE</span>
+              </h3>
+
+              <p class="project__overview">
+                A web-based centralized and longitudinal treatment tracking system for Emmanuel Hospital Dialysis
+                Center.
+              </p>
+
+              <div class="project__role">
+                <p class="label">Role</p>
+                <p>Documentation and Testing Lead / System Analyst</p>
+              </div>
+
+              <div class="project__block">
+                <p class="label">Contributions</p>
+                <ul class="project__list">
+                  <li>Created the ERD, IPO, Context Diagram, Level 1 DFD, and Use Case Diagram.</li>
+                  <li>Prepared and reviewed technical documentation, including formatting and content checks.</li>
+                  <li>Performed manual functional and navigation testing, including data verification and UI review.</li>
+                  <li>Identified functional issues, spelling errors, and UI improvement opportunities.</li>
+                </ul>
+              </div>
+
+              <p class="project__note">
+                I did not code or develop this system, or design the full prototype. My
+                contribution focused on system analysis, documentation, manual testing,
+                and selected Figma connections.
+              </p>
+            </div>
+          </article>
+
+          <article class="project project--reverse reveal">
+            <figure class="project__media">
+              <div class="preview">
+                <div class="preview__bar" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <p>pwc / title slide</p>
+                </div>
+                <div class="preview__screen">
+                  <img
+                    class="preview__image"
+                    src="assets/images/PWC.png"
+                    alt="Title slide for the PWC inclusive employment analysis platform for persons with disabilities"
+                    width="1920"
+                    height="1080"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+              </div>
+              <figcaption class="preview__caption">
+                <span>PWC title slide</span>
+                <span>Inclusive employment analysis platform</span>
+              </figcaption>
+            </figure>
+
+            <div class="project__content">
+              <div class="project__top">
+                <span class="project__number">02</span>
+                <span class="label">Mini-capstone project</span>
+              </div>
+
+              <h3 class="project__title">
+                <span>PWC (Person with Capabilities)</span>
+              </h3>
+
+              <p class="project__overview">
+                An inclusive platform with an employment analysis system for persons with
+                disabilities (amputees) in San Ildefonso, Bulacan.
+              </p>
+
+              <div class="project__role">
+                <p class="label">Role</p>
+                <p>Project Manager and Documentation Lead</p>
+              </div>
+
+              <div class="project__block">
+                <p class="label">Contributions</p>
+                <ul class="project__list">
+                  <li>Coordinated project tasks and monitored the five-member team's progress.</li>
+                  <li>Created system diagrams.</li>
+                  <li>Contributed to project documentation.</li>
+                  <li>Conducted research and analysis.</li>
+                </ul>
+              </div>
+
+              <p class="project__note">
+                The team created a UI/UX prototype, but I did not personally design it or
+                code the system.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">04 / Education</p>
+          <div class="section-head__body">
+            <h2>Academic background.</h2>
+          </div>
+        </div>
+
+        <div class="education__list">
+          <article class="education__item reveal">
+            <p class="education__period">2023 &mdash; Present</p>
+            <div class="education__body">
+              <h3>Bulacan Agricultural State College</h3>
+              <p class="education__program">Bachelor of Science in Information Technology</p>
+              <p class="education__meta">Expected graduation &middot; June 2027</p>
+            </div>
+          </article>
+
+          <article class="education__item reveal">
+            <p class="education__period">2016 &mdash; 2022</p>
+            <div class="education__body">
+              <h3>San Ildefonso National High School</h3>
+              <p class="education__program">Junior and Senior High School</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">05 / Credentials</p>
+          <div class="section-head__body">
+            <h2>Certifications and seminars.</h2>
+          </div>
+        </div>
+
+        <ol class="credential-list">
+          <li class="credential reveal">
+            <time class="credential__date" datetime="2026-10-06">October 6, 2026</time>
+            <span class="credential__type credential__type--seminar">Seminar</span>
+            <div class="credential__body">
+              <h3>IT Career Paths: Identifying Your Place in the Digital Industry</h3>
+              <p>BASC Builders of Information Technology Society</p>
+            </div>
+          </li>
+
+          <li class="credential reveal">
+            <span class="credential__date">Various dates</span>
+            <span class="credential__type credential__type--certification">Online Courses</span>
+            <div class="credential__body">
+                <h3>Programming and Technology Courses</h3>
+                <p>SoloLearn</p>
+                <p>
+                Coding Foundations, Introduction to C++, Introduction to HTML,
+                Introduction to Java, Introduction to SQL, Introduction to Python,
+                C++ Intermediate, Java Intermediate, and SQL Intermediate.
+                </p>
+            </div>
+          </li>
+
+          <li class="credential reveal">
+            <time class="credential__date" datetime="2025-11-23">November 23, 2025</time>
+            <span class="credential__type credential__type--certification">Certification</span>
+            <div class="credential__body">
+              <h3>Networking Basics</h3>
+              <p>DICT-ITU DCT Initiative</p>
+            </div>
+          </li>
+
+          <li class="credential reveal">
+            <time class="credential__date" datetime="2025-11-13">November 13, 2025</time>
+            <span class="credential__type credential__type--certification">Certification</span>
+            <div class="credential__body">
+              <h3>IPv4, IPv6, VLAN and Subnetting Fundamentals</h3>
+              <p>Tech Academy</p>
+            </div>
+          </li>
+
+          <li class="credential reveal">
+            <time class="credential__date" datetime="2025-11-07">November 7, 2025</time>
+            <span class="credential__type credential__type--seminar">Seminar</span>
+            <div class="credential__body">
+              <h3>Guiding Intelligence: Understanding the Ethics of Using Artificial Intelligence</h3>
+              <p>BASC Builders of Information Technology Society</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="shell contact__grid">
+        <div class="contact__intro reveal">
+          <p class="section-index">06 / Contact</p>
+          <h2>Let's connect.</h2>
+          <p>
+            If my background fits your team, I would be glad to hear from you.
+          </p>
+        </div>
+
+        <div class="contact__details reveal">
+          <div class="contact__row">
+            <p class="label">Email</p>
+            <a class="contact__email" href="mailto:rafael.v.espiritu.ph@gmail.com">rafael.v.espiritu.ph@gmail.com</a>
+            <button class="copy-button" type="button" data-copy-email="rafael.v.espiritu.ph@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="9" y="9" width="11" height="11" rx="2"/>
+                <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
+              </svg>
+              Copy email
+            </button>
+          </div>
+
+          <div class="contact__row">
+            <p class="label">LinkedIn</p>
+            <a class="contact__link" href="https://www.linkedin.com/in/rafael-v-espiritu" target="_blank" rel="noopener noreferrer">
+              linkedin.com/in/rafael-v-espiritu
+            </a>
+          </div>
+
+          <div class="contact__row">
+            <p class="label">GitHub</p>
+            <a class="contact__link" href="https://github.com/rafkhrap" target="_blank" rel="noopener noreferrer">
+              github.com/rafkhrap
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer__inner">
+      <p>&copy; <span id="current-year">2026</span> Rafael V. Espiritu</p>
+      <a class="footer__top" href="#home">
+        Back to top
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 19V5M6 11l6-6 6 6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
